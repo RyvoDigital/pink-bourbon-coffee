@@ -1,0 +1,18 @@
+# OS / editor
+.DS_Store
+**/.DS_Store
+
+# Local Claude tooling / settings
+.claude/
+
+# Local dev helper — NOT used by the static deploy (Vercel serves static files
+# and handles caching itself). Kept out so the repo is a pure static site.
+devserver.py
+
+# Scratch / preview render artifacts
+tmp_shots/
+tmp_review/
+__*.png
+__*.html
+preview-*.png
+preview-*.html

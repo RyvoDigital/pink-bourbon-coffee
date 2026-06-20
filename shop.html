@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shop — Pink Bourbon</title>
+<meta name="description" content="Take it home. Specialty coffee beans from Pink Bourbon, Madrid.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Paytone+One&family=Mulish:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-loading">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="pb" viewBox="0 0 722 722"><g transform="translate(0,722) scale(0.1,-0.1)"><path d="M771 4631 c-46 -158 -117 -267 -305 -469 -150 -160 -192 -227 -237 -372 -29 -94 -31 -242 -5 -340 39 -147 79 -206 307 -455 150 -164 204 -261 265 -472 2 -9 31 -13 100 -13 l96 0 -7 43 c-13 73 -64 219 -104 293 l-39 71 102 5 c313 17 580 238 651 541 21 90 19 247 -5 341 -71 279 -324 496 -609 522 l-71 7 0 -94 0 -95 83 -15 c107 -21 187 -60 262 -130 109 -103 164 -228 164 -374 0 -242 -170 -450 -407 -501 -85 -17 -120 -17 -207 1 -131 28 -241 99 -311 202 -74 107 -98 191 -92 315 8 147 51 226 219 405 127 135 173 193 238 301 44 73 110 247 125 330 l6 32 -98 0 -98 0 -23 -79z M800 4044 c-203 -55 -338 -259 -309 -468 17 -124 112 -261 219 -316 192 -98 430 -40 547 133 57 85 75 149 71 258 -3 86 -6 102 -40 171 -91 183 -292 275 -488 222z m159 -185 c147 -31 223 -191 155 -328 -85 -169 -330 -168 -410 2 -62 134 6 286 144 323 60 16 52 16 111 3z"/></g></symbol></svg>
+
+<div id="preloader"><div style="display:flex;flex-direction:column;align-items:center"><span class="pb-ico pl-mark"><svg><use href="#pb"></use></svg></span><div class="pl-count">0</div><div class="pl-word">we are coffee</div></div></div>
+<div class="pagewipe" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="nav__brand" href="index.html" aria-label="Pink Bourbon home" data-magnetic><span class="pb-ico"><svg><use href="#pb"></use></svg></span><span class="wm">pink bourbon</span></a>
+  <nav class="nav__links" aria-label="Primary">
+    <a class="tlink" href="shop.html">Shop</a><a class="tlink" href="catering.html">Catering</a>
+    <a class="tlink" href="menu.html">Menu</a><a class="tlink" href="menu.html#space">Café</a>
+  </nav>
+  <a class="nav__cart" href="shop.html" data-magnetic aria-label="Cart">Cart <span class="badge">0</span></a>
+  <button class="nav__burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+<nav class="navmenu" aria-label="Mobile"><a href="shop.html">Shop</a><a href="catering.html">Catering</a><a href="menu.html">Menu</a><a href="menu.html#space">Café</a><div class="navmenu__foot">Diego de León 41 · Madrid</div></nav>
+
+<main>
+  <!-- HERO + RACK / GRID (single section — no boundary, no margin-collapse band) -->
+  <section class="section beat-paper grain phero" aria-label="Shop">
+    <div class="wrap center">
+      <span class="dateline dateline--center" data-reveal>Madrid — The Stand · Issue 01</span>
+      <h1 class="h1" data-reveal style="margin-top:.3em">Take it home.</h1>
+      <p class="lead measure" data-reveal style="margin:1.2rem auto 0">A rack of editions — each coffee a title on the stand. Single origins, blends, decaf, roasted small.</p>
+    </div>
+
+    <div class="wrap" style="margin-top:clamp(1.5rem,4vw,3rem)">
+      <div class="chips">
+        <button class="chip is-active" data-filter="all">All</button>
+        <button class="chip" data-filter="single-origin">Single Origin</button>
+        <button class="chip" data-filter="blends">Blends</button>
+        <button class="chip" data-filter="decaf">Decaf</button>
+      </div>
+
+      <!-- PLACEHOLDER: confirm catalogue, tasting notes, batch codes & prices with client -->
+      <div class="shopgrid" data-reveal-group>
+
+        <article class="pcard" data-cat="single-origin">
+          <div class="pcard__media"><img src="assets/img/packaging/bag-coral-cut.png" alt="Colombia Pink Bourbon coffee bag"></div>
+          <div class="pcard__body">
+            <div class="pcard__name"><a href="product.html" class="tlink" style="color:inherit">Colombia — Pink Bourbon</a></div>
+            <div class="pcard__notes">The namesake — first quality.</div>
+            <div class="spec">
+              <div class="spec__row"><span class="spec__k">Taste</span><span class="spec__v">Floral · Stone fruit</span></div>
+              <div class="spec__row"><span class="spec__k">Roast</span><span class="spec__v">Light–Medium</span></div>
+              <div class="spec__row"><span class="spec__k">Origin</span><span class="spec__v">Huila, Colombia</span></div>
+              <div class="spec__code"><span>FIRST QUALITY</span><span>20 0170 04</span></div>
+            </div>
+            <div class="pcard__foot">
+              <span class="pcard__price">€14</span>
+              <button class="addcart" data-add data-id="colombia-pb" data-name="Colombia — Pink Bourbon" data-price="14" data-img="assets/img/packaging/bag-coral-cut.png">Add to cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-cat="single-origin">
+          <div class="pcard__media"><img src="assets/img/packaging/bag-coral-cut.png" alt="Ethiopia Natural coffee bag"></div>
+          <div class="pcard__body">
+            <div class="pcard__name">Ethiopia Natural</div>
+            <div class="pcard__notes">Wild and aromatic.</div>
+            <div class="spec">
+              <div class="spec__row"><span class="spec__k">Taste</span><span class="spec__v">Blueberry · Jasmine</span></div>
+              <div class="spec__row"><span class="spec__k">Roast</span><span class="spec__v">Light</span></div>
+              <div class="spec__row"><span class="spec__k">Origin</span><span class="spec__v">Guji, Ethiopia</span></div>
+              <div class="spec__code"><span>FIRST QUALITY</span><span>20 0241 02</span></div>
+            </div>
+            <div class="pcard__foot">
+              <span class="pcard__price">€15</span>
+              <button class="addcart" data-add data-id="ethiopia-natural" data-name="Ethiopia Natural" data-price="15" data-img="assets/img/packaging/bag-coral-cut.png">Add to cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-cat="single-origin">
+          <div class="pcard__media"><img src="assets/img/packaging/bag-coral-cut.png" alt="Brazil Cerrado coffee bag"></div>
+          <div class="pcard__body">
+            <div class="pcard__name">Brazil Cerrado</div>
+            <div class="pcard__notes">Comforting and round.</div>
+            <div class="spec">
+              <div class="spec__row"><span class="spec__k">Taste</span><span class="spec__v">Cocoa · Hazelnut</span></div>
+              <div class="spec__row"><span class="spec__k">Roast</span><span class="spec__v">Medium</span></div>
+              <div class="spec__row"><span class="spec__k">Origin</span><span class="spec__v">Cerrado, Brazil</span></div>
+              <div class="spec__code"><span>FIRST QUALITY</span><span>20 0188 07</span></div>
+            </div>
+            <div class="pcard__foot">
+              <span class="pcard__price">€13</span>
+              <button class="addcart" data-add data-id="brazil-cerrado" data-name="Brazil Cerrado" data-price="13" data-img="assets/img/packaging/bag-coral-cut.png">Add to cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-cat="single-origin">
+          <div class="pcard__media"><img src="assets/img/packaging/bag-coral-cut.png" alt="Guatemala Antigua coffee bag"></div>
+          <div class="pcard__body">
+            <div class="pcard__name">Guatemala Antigua</div>
+            <div class="pcard__notes">Sweet and balanced.</div>
+            <div class="spec">
+              <div class="spec__row"><span class="spec__k">Taste</span><span class="spec__v">Toffee · Orange</span></div>
+              <div class="spec__row"><span class="spec__k">Roast</span><span class="spec__v">Medium</span></div>
+              <div class="spec__row"><span class="spec__k">Origin</span><span class="spec__v">Antigua, Guatemala</span></div>
+              <div class="spec__code"><span>FIRST QUALITY</span><span>20 0212 05</span></div>
+            </div>
+            <div class="pcard__foot">
+              <span class="pcard__price">€14</span>
+              <button class="addcart" data-add data-id="guatemala-antigua" data-name="Guatemala Antigua" data-price="14" data-img="assets/img/packaging/bag-coral-cut.png">Add to cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-cat="blends">
+          <div class="pcard__media"><img src="assets/img/packaging/bag-black.png" alt="House Blend coffee bag"></div>
+          <div class="pcard__body">
+            <div class="pcard__name">House Blend — "We Are Coffee"</div>
+            <div class="pcard__notes">Everyday, all day.</div>
+            <div class="spec">
+              <div class="spec__row"><span class="spec__k">Taste</span><span class="spec__v">Chocolate · Brown sugar</span></div>
+              <div class="spec__row"><span class="spec__k">Roast</span><span class="spec__v">Medium–Dark</span></div>
+              <div class="spec__row"><span class="spec__k">Origin</span><span class="spec__v">Colombia · Brazil</span></div>
+              <div class="spec__code"><span>FIRST QUALITY</span><span>20 0001 09</span></div>
+            </div>
+            <div class="pcard__foot">
+              <span class="pcard__price">€12</span>
+              <button class="addcart" data-add data-id="house-blend" data-name='House Blend — "We Are Coffee"' data-price="12" data-img="assets/img/packaging/bag-black.png">Add to cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-cat="decaf">
+          <div class="pcard__media"><img src="assets/img/packaging/bag-black.png" alt="Decaf Colombia coffee bag"></div>
+          <div class="pcard__body">
+            <div class="pcard__name">Decaf Colombia</div>
+            <div class="pcard__notes">All the ritual, none of the buzz.</div>
+            <div class="spec">
+              <div class="spec__row"><span class="spec__k">Taste</span><span class="spec__v">Caramel · Red apple</span></div>
+              <div class="spec__row"><span class="spec__k">Roast</span><span class="spec__v">Medium (EA decaf)</span></div>
+              <div class="spec__row"><span class="spec__k">Origin</span><span class="spec__v">Cauca, Colombia</span></div>
+              <div class="spec__code"><span>FIRST QUALITY</span><span>20 0305 01</span></div>
+            </div>
+            <div class="pcard__foot">
+              <span class="pcard__price">€13</span>
+              <button class="addcart" data-add data-id="decaf-colombia" data-name="Decaf Colombia" data-price="13" data-img="assets/img/packaging/bag-black.png">Add to cart</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__top">
+    <div class="footer__brand"><span class="pb-ico"><svg><use href="#pb"></use></svg></span><div class="footer__masthead font-logo">we are coffee<span class="dot">.</span></div></div>
+    <div class="footer__col"><h4>Shop</h4><a href="shop.html">All coffee</a><a href="shop.html">Single origin</a><a href="shop.html">Blends</a><a href="shop.html">Decaf</a></div>
+    <div class="footer__col"><h4>Visit</h4><a href="menu.html">Menu</a><a href="menu.html#space">The space</a><a href="catering.html">Catering</a><a href="https://maps.google.com/?q=Diego+de+Leon+41+Madrid" target="_blank" rel="noopener">Diego de León 41, Madrid</a></div>
+    <div class="footer__col"><h4>Newsletter</h4><form class="footer__news" data-mock-form data-success="Subscribed — welcome."><input type="email" placeholder="your email" aria-label="Email" required><button class="btn" type="submit" style="padding:.7em 1.1em">→</button></form><a href="mailto:hello@pinkbourbon.coffee" style="margin-top:1em">hello@pinkbourbon.coffee</a></div>
+  </div>
+  <div class="wrap footer__bottom"><span>© 2026 Pink Bourbon Espresso Bar</span><span>Site by Ryvo Digital</span></div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script src="js/commerce.js"></script>
+<script src="js/lenis-gsap.js"></script>
+</body>
+</html>

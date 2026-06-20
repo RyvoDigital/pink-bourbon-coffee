@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pink Bourbon — Espresso Bar · Madrid</title>
+<meta name="description" content="Pink Bourbon Espresso Bar — specialty coffee beans and mobile coffee catering, Madrid. we are coffee.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Paytone+One&family=Mulish:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-loading">
+
+<!-- PB icon sprite (real pb-mark.svg path, themeable via currentColor) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="pb" viewBox="0 0 722 722">
+    <g transform="translate(0,722) scale(0.1,-0.1)">
+      <path d="M771 4631 c-46 -158 -117 -267 -305 -469 -150 -160 -192 -227 -237 -372 -29 -94 -31 -242 -5 -340 39 -147 79 -206 307 -455 150 -164 204 -261 265 -472 2 -9 31 -13 100 -13 l96 0 -7 43 c-13 73 -64 219 -104 293 l-39 71 102 5 c313 17 580 238 651 541 21 90 19 247 -5 341 -71 279 -324 496 -609 522 l-71 7 0 -94 0 -95 83 -15 c107 -21 187 -60 262 -130 109 -103 164 -228 164 -374 0 -242 -170 -450 -407 -501 -85 -17 -120 -17 -207 1 -131 28 -241 99 -311 202 -74 107 -98 191 -92 315 8 147 51 226 219 405 127 135 173 193 238 301 44 73 110 247 125 330 l6 32 -98 0 -98 0 -23 -79z M800 4044 c-203 -55 -338 -259 -309 -468 17 -124 112 -261 219 -316 192 -98 430 -40 547 133 57 85 75 149 71 258 -3 86 -6 102 -40 171 -91 183 -292 275 -488 222z m159 -185 c147 -31 223 -191 155 -328 -85 -169 -330 -168 -410 2 -62 134 6 286 144 323 60 16 52 16 111 3z"/>
+    </g>
+  </symbol>
+</svg>
+
+<!-- PRELOADER -->
+<div id="preloader">
+  <div style="display:flex;flex-direction:column;align-items:center">
+    <span class="pb-ico pl-mark"><svg><use href="#pb"></use></svg></span>
+    <div class="pl-count">0</div>
+    <div class="pl-word">we are coffee</div>
+  </div>
+</div>
+
+<!-- PAGE TRANSITION -->
+<div class="pagewipe" aria-hidden="true"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a class="nav__brand" href="index.html" aria-label="Pink Bourbon home" data-magnetic>
+    <span class="pb-ico"><svg><use href="#pb"></use></svg></span>
+    <span class="wm">pink bourbon</span>
+  </a>
+  <nav class="nav__links" aria-label="Primary">
+    <a class="tlink" href="shop.html">Shop</a>
+    <a class="tlink" href="catering.html">Catering</a>
+    <a class="tlink" href="menu.html">Menu</a>
+    <a class="tlink" href="menu.html#space">Café</a>
+  </nav>
+  <a class="nav__cart" href="shop.html" data-magnetic aria-label="Cart">
+    Cart <span class="badge">0</span>
+  </a>
+  <button class="nav__burger" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- MOBILE OVERLAY MENU -->
+<nav class="navmenu" aria-label="Mobile">
+  <a href="shop.html">Shop</a>
+  <a href="catering.html">Catering</a>
+  <a href="menu.html">Menu</a>
+  <a href="menu.html#space">Café</a>
+  <div class="navmenu__foot">Diego de León 41 · Madrid</div>
+</nav>
+
+<main>
+  <!-- ===== 1+2 · HERO ⇒ CHERRY→BEAN BURST — ONE pinned, continuous scrub ===== -->
+  <!-- Frame 0 = the hero state (cherry still + "we are coffee"). Scrolling from the
+       hero locks immediately and the same scroll scrubs: masthead out → cherry→bean
+       morph → "begins as a cherry" → gap → slot-machine titles → release. -->
+  <section class="burst" data-burst aria-label="we are coffee — every Pink Bourbon begins as a cherry">
+    <div class="burst__pin">
+      <div class="burst__media">
+        <img class="burst__poster" src="assets/img/posters/hero-cherry.jpg"
+             alt="Ripe pink coffee cherries on the branch" width="1920" height="1080" fetchpriority="high">
+        <canvas class="burst__canvas" aria-hidden="true"></canvas>
+      </div>
+      <img class="burst__fallback" src="assets/img/posters/burst-settled.jpg"
+           alt="Roasted Pink Bourbon coffee beans, settled" loading="lazy" width="1920" height="1080">
+      <div class="burst__scrim"></div>
+
+      <!-- frame-0 hero state -->
+      <div class="burst__hero" data-hero-layer>
+        <span class="dateline dateline--center" data-hero-el>Madrid — Specialty Coffee</span>
+        <h1 class="hero__masthead font-logo" data-hero-el>we are coffee<span class="dot">.</span></h1>
+        <p class="hero__rot" data-hero-el>Coffee for your
+          <span class="rotw"><span>morning.</span><span>office.</span><span>festival.</span><span>wedding.</span><span>everyday.</span></span>
+        </p>
+      </div>
+
+      <!-- opening headline (mid-scrub) -->
+      <div class="burst__copy wrap center">
+        <span class="dateline dateline--center" data-burst-copy>The Origin</span>
+        <h2 class="h2 eyebrow-mt" data-burst-copy>Every Pink Bourbon<br>begins as a cherry.</h2>
+      </div>
+
+      <!-- slot-machine titles (end of scrub) -->
+      <div class="burst__slot" data-burst-slot aria-hidden="true">
+        <div class="slot-line">From a cherry<span class="dot">.</span></div>
+        <div class="slot-line">To a bean<span class="dot">.</span></div>
+        <div class="slot-line">To your cup<span class="dot">.</span></div>
+      </div>
+
+      <div class="hero__cue" data-hero-el><span>scroll</span><span class="bar"></span></div>
+    </div>
+  </section>
+
+  <!-- ============ 3 · BEAN → BAG (warm editorial) ============ -->
+  <section class="section beat-warm grain" aria-label="Roasted small, curated">
+    <div class="wrap split">
+      <div class="stack-sm">
+        <span class="dateline" data-reveal>Issue 01 — The Roast</span>
+        <h2 class="h2" data-reveal>Roasted small.<br>Curated from<br>Europe's best.</h2>
+        <p class="lead measure" data-reveal>Small batches, dialled in. We taste across Europe's finest roasters and bag only what we'd brew ourselves.</p>
+        <a class="tlink" href="shop.html" data-reveal style="font-size:var(--fs-lead);color:var(--coral)">Browse the shelf →</a>
+      </div>
+      <div class="beanbag" data-beanbag>
+        <div class="beanbag__frame">
+          <img class="bag" src="assets/img/packaging/bag-coral-cut.png" alt="Pink Bourbon Colombian coffee — coral bags" style="width:92%">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 4 · SHOP TEASER — newsstand rack (warm editorial) ============ -->
+  <!-- Title + cards + button all live INSIDE the pin (flex: head→stage→foot) so all
+       three stay on-screen while pinned, and the cards (in the stage) can never reach
+       the foot (button + hint). -->
+  <section class="section beat-paper grain rack" data-rack aria-label="Take it home">
+    <div class="rack__pin">
+      <div class="rack__head wrap center">
+        <span class="dateline dateline--center" data-reveal>The Stand — Issue 01</span>
+        <h2 class="h2 eyebrow-mt" data-reveal>Take it home.</h2>
+      </div>
+      <div class="rack__stage">
+        <article class="edition" data-ed="0">
+          <div class="edition__issue">No.01 · Single Origin</div>
+          <img src="assets/img/packaging/bag-coral.png" alt="Colombia Pink Bourbon">
+          <div class="edition__title">Colombia — Pink Bourbon</div>
+          <div class="edition__price">€14</div>
+        </article>
+        <article class="edition" data-ed="1">
+          <div class="edition__issue">No.02 · House Blend</div>
+          <img src="assets/img/packaging/bag-black.png" alt="House blend — We Are Coffee">
+          <div class="edition__title">"We Are Coffee" Blend</div>
+          <div class="edition__price">€12</div>
+        </article>
+        <article class="edition" data-ed="2">
+          <div class="edition__issue">No.03 · To Go</div>
+          <img src="assets/img/packaging/cup-kraft.png" alt="Kraft cup">
+          <div class="edition__title">Cold Brew — to go</div>
+          <div class="edition__price">€3.50</div>
+        </article>
+      </div>
+      <div class="rack__foot wrap center">
+        <div class="rack__hint">scroll the stand</div>
+        <a class="btn" href="shop.html" data-magnetic>Shop the beans <span class="arr">→</span></a>
+      </div>
+    </div>
+    <!-- PLACEHOLDER: confirm catalogue with client -->
+  </section>
+
+  <!-- ============ 5 · THE CUP (dark cinematic) ============ -->
+  <section class="section cup beat-black" aria-label="Drink it here">
+    <div class="cup__media">
+      <img src="assets/img/cafe/pour.jpg" alt="Barista pouring latte art" data-cup-media>
+    </div>
+    <div class="wrap cup__inner split">
+      <div class="stack-sm">
+        <span class="dateline" data-reveal>The Bar — Diego de León 41</span>
+        <h2 class="h2" data-reveal>Drink it here.</h2>
+        <p class="lead measure" data-reveal>Golden-hour espresso from a converted Madrid kiosk. Honest, brief, good.</p>
+        <a class="btn btn--ghost" href="menu.html" data-magnetic data-reveal>See the menu <span class="arr">→</span></a>
+      </div>
+      <ul class="cup__menu" data-reveal-group>
+        <li><span>Espresso · Americano · Filter</span><span class="price">€2.50</span></li>
+        <li><span>Con Leche · Flat White</span><span class="price">€3.00</span></li>
+        <li><span>Cold Brew · Iced Latte</span><span class="price">€3.50</span></li>
+        <li><span>Espresso Tonic · Shakerato</span><span class="price">€5.00</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ 6 · CATERING — pinned walkthrough (dark cinematic) ============ -->
+  <section class="section walk beat-dark" data-walk aria-label="Bring it to your event">
+    <div class="wrap center">
+      <span class="dateline dateline--center" data-reveal>On The Road</span>
+      <h2 class="h2 eyebrow-mt" data-reveal>Bring it to your event.</h2>
+    </div>
+    <div class="wrap walk__grid" style="margin-top:clamp(2rem,5vw,3.5rem)">
+      <div class="walk__media media-soon" role="img" aria-label="Catering film — coming soon">
+        <span class="pb-ico"><svg><use href="#pb"></use></svg></span>
+        <span class="media-soon__label">Catering film</span>
+        <span class="media-soon__sub">Footage coming soon</span>
+      </div>
+      <div class="walk__steps">
+        <div class="walk__step is-active" data-step>
+          <div class="walk__num">01</div>
+          <h3 class="h3">We come to you.</h3>
+          <p class="measure">A turnkey cart, set up anywhere — office, festival, rooftop, vineyard.</p>
+        </div>
+        <div class="walk__step" data-step>
+          <div class="walk__num">02</div>
+          <h3 class="h3">Pro baristas,<br>unlimited specialty coffee.</h3>
+          <p class="measure">Real espresso, fresh and plant milks, dialled in all day.</p>
+        </div>
+        <div class="walk__step" data-step>
+          <div class="walk__num">03</div>
+          <h3 class="h3">Genuine hospitality.</h3>
+          <p class="measure">Full setup and teardown. You host; we pour.</p>
+        </div>
+      </div>
+    </div>
+    <div class="wrap center" style="margin-top:2.5rem"><a class="btn" href="catering.html" data-magnetic>Book catering <span class="arr">→</span></a></div>
+  </section>
+
+  <!-- ============ 7 · PROOF (warm editorial) ============ -->
+  <!-- item 8 — tightened vertical padding so the section isn't a sparse empty band -->
+  <section class="section beat-warm grain" aria-label="Proof" style="padding-block:clamp(2.75rem,5vw,5rem)">
+    <div class="wrap center"><span class="dateline dateline--center" data-reveal>The Record</span></div>
+    <div class="wrap" data-reveal-group style="display:flex;gap:clamp(1.5rem,6vw,5rem);justify-content:center;margin:1.6rem 0 0;flex-wrap:wrap;text-align:center">
+      <div><div class="h2 black" data-count="50" data-suffix="k+">0</div><div class="dateline" style="color:var(--ink);justify-content:center">cups poured</div></div>
+      <div><div class="h2 black" data-count="120" data-suffix="+">0</div><div class="dateline" style="color:var(--ink);justify-content:center">events</div></div>
+      <div><div class="h2 black" data-count="8" data-suffix="">0</div><div class="dateline" style="color:var(--ink);justify-content:center">cities</div></div>
+    </div>
+    <!-- PLACEHOLDER: confirm stats with client -->
+    <div class="marquee" style="margin-top:clamp(2rem,5vw,3.5rem)"><div class="marquee__track">
+      <span>Liferay DevCon</span><span>Woman Rocks</span><span>IFEMA</span><span>Festivals</span><span>Weddings</span>
+      <span>Liferay DevCon</span><span>Woman Rocks</span><span>IFEMA</span><span>Festivals</span><span>Weddings</span>
+    </div></div>
+    <div class="wrap clips" data-reveal-group>
+      <blockquote class="clip"><p>"The best coffee at any event we've run — people queued just to talk to the baristas."</p><cite>Liferay DevCon</cite></blockquote>
+      <blockquote class="clip"><p>"A proper espresso bar that rolls up to your door. Madrid needed this."</p><cite>Woman Rocks</cite></blockquote>
+      <blockquote class="clip"><p>"Pink Bourbon turned our stand into the busiest corner of the fair."</p><cite>IFEMA</cite></blockquote>
+    </div>
+    <!-- PLACEHOLDER: confirm reviews with client -->
+  </section>
+
+  <!-- ============ 8 · CONTACT / CTA (dark cinematic) ============ -->
+  <section class="section beat-dark" aria-label="Get in touch">
+    <div class="wrap center">
+      <!-- ambient, self-playing bean open/close loop (rAF timer, IO-gated; NOT scroll-driven) -->
+      <div class="cbean-wrap" data-cbean>
+        <svg class="cbean" viewBox="-60 -80 120 160" aria-hidden="true">
+          <defs>
+            <radialGradient id="cbeanGlow" cx="50%" cy="50%" r="60%">
+              <stop offset="0%" stop-color="#F6A623" stop-opacity="0.95"/>
+              <stop offset="55%" stop-color="#F2A07A" stop-opacity="0.45"/>
+              <stop offset="100%" stop-color="#F08479" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <ellipse class="cbean__glow" cx="0" cy="0" rx="22" ry="52" fill="url(#cbeanGlow)"/>
+          <path class="cbean__half cbean__half--l" d="M0,-58 A30,58 0 0 0 0,58 C7,28 -7,-28 0,-58 Z"/>
+          <path class="cbean__half cbean__half--r" d="M0,-58 A30,58 0 0 1 0,58 C-7,28 7,-28 0,-58 Z"/>
+        </svg>
+      </div>
+      <h2 class="h2" data-reveal>we are coffee<span style="color:var(--coral)">.</span></h2>
+      <p class="lead measure" data-reveal style="margin:.8rem auto 0">Two ways in.</p>
+      <div style="display:flex;gap:1rem;justify-content:center;margin-top:1.6rem;flex-wrap:wrap">
+        <a class="btn" href="shop.html" data-magnetic>Shop the beans <span class="arr">→</span></a>
+        <a class="btn btn--ghost" href="catering.html" data-magnetic>Book catering <span class="arr">→</span></a>
+      </div>
+      <div class="locard" style="margin-inline:auto;text-align:center">
+        <span class="dateline" style="justify-content:center">Find the bar</span>
+        <strong>Diego de León 41 · Madrid</strong>
+        <a class="tlink" href="mailto:hello@pinkbourbon.coffee" style="color:var(--coral)">hello@pinkbourbon.coffee</a>
+      </div>
+      <div class="socials">
+        <a class="tlink" href="#" aria-label="Instagram">Instagram</a>
+        <a class="tlink" href="#" aria-label="TikTok">TikTok</a>
+        <a class="tlink" href="#" aria-label="Spotify">Spotify</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap footer__top">
+    <div class="footer__brand">
+      <span class="pb-ico"><svg><use href="#pb"></use></svg></span>
+      <div class="footer__masthead font-logo">we are coffee<span class="dot">.</span></div>
+    </div>
+    <div class="footer__col"><h4>Shop</h4>
+      <a href="shop.html">All coffee</a><a href="shop.html">Single origin</a>
+      <a href="shop.html">Blends</a><a href="shop.html">Decaf</a></div>
+    <div class="footer__col"><h4>Visit</h4>
+      <a href="menu.html">Menu</a><a href="menu.html#space">The space</a>
+      <a href="catering.html">Catering</a>
+      <a href="https://maps.google.com/?q=Diego+de+Leon+41+Madrid" target="_blank" rel="noopener">Diego de León 41, Madrid</a></div>
+    <div class="footer__col"><h4>Newsletter</h4>
+      <form class="footer__news" data-mock-form>
+        <input type="email" placeholder="your email" aria-label="Email" required>
+        <button class="btn" type="submit" style="padding:.7em 1.1em">→</button>
+      </form>
+      <a href="mailto:hello@pinkbourbon.coffee" style="margin-top:1em">hello@pinkbourbon.coffee</a>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <span>© 2026 Pink Bourbon Espresso Bar</span>
+    <span>Site by Ryvo Digital</span>
+  </div>
+</footer>
+
+<!-- SCRIPTS: Lenis → GSAP → ScrollTrigger → burst(canvas frame-scrub) → boot -->
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script src="js/three-hero.js"></script>
+<script src="js/lenis-gsap.js"></script>
+</body>
+</html>
